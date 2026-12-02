@@ -240,3 +240,7 @@ We publish these rather than wait to be asked.
 ## Licence
 
 MIT — see `LICENSE`. Third-party models retain their own licences.
+
+---
+
+Project page: [ramyaventures.in/projects/aavaran](https://ramyaventures.in/projects/aavaran)
